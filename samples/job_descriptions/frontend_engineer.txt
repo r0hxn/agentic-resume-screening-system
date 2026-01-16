@@ -1,0 +1,26 @@
+Frontend Engineer - React
+
+About the Company:
+Join our innovative tech startup building the next generation of fintech solutions.
+
+Requirements:
+- 2+ years of experience with React.js
+- Strong proficiency in JavaScript/TypeScript
+- Experience with state management (Redux, Context API)
+- Understanding of responsive design and CSS
+- Experience with REST API integration
+- Knowledge of version control with Git
+
+Nice to Have:
+- Experience with Next.js
+- Testing experience (Jest, React Testing Library)
+- Knowledge of GraphQL
+- UI/UX design sensibility
+- Experience with design systems
+
+What You'll Do:
+- Build responsive and performant web applications
+- Collaborate with designers to implement pixel-perfect UIs
+- Work with backend team on API integration
+- Write unit and integration tests
+- Participate in agile ceremonies

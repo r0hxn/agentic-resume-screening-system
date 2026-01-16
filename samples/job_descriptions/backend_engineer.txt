@@ -1,0 +1,28 @@
+Backend Engineer - Python
+
+About the Role:
+We're looking for a Backend Engineer to join our growing team and help build scalable services.
+
+Requirements:
+- 3+ years of experience in backend development with Python
+- Strong understanding of REST APIs and API design principles
+- Experience with relational databases (PostgreSQL, MySQL)
+- Familiarity with Docker and containerization
+- Good problem-solving and debugging skills
+- Experience with Git version control
+
+Preferred Qualifications:
+- Experience with FastAPI or Django REST Framework
+- Knowledge of message queues (RabbitMQ, Kafka, Redis)
+- AWS or cloud platform experience
+- CI/CD pipeline experience
+- Experience with microservices architecture
+- Knowledge of system design principles
+
+Responsibilities:
+- Design and implement backend services and APIs
+- Write clean, maintainable, and well-tested code
+- Participate in code reviews and technical discussions
+- Collaborate with frontend and mobile teams
+- Help improve engineering processes and practices
+- Mentor junior developers

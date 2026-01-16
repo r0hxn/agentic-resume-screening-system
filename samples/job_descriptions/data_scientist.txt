@@ -1,0 +1,26 @@
+Data Scientist
+
+About Us:
+We're a healthcare analytics company using AI to improve patient outcomes.
+
+Must Have:
+- PhD or Master's in Computer Science, Statistics, or related field
+- 3+ years of experience in data science or machine learning
+- Strong proficiency in Python and data science libraries (pandas, scikit-learn, numpy)
+- Experience with deep learning frameworks (PyTorch, TensorFlow)
+- Strong statistical analysis and modeling skills
+- Experience with SQL and data manipulation
+
+Preferred:
+- Experience in healthcare domain
+- Knowledge of NLP and text processing
+- Experience with MLOps and model deployment
+- Publications in peer-reviewed journals
+- Experience with cloud ML services (AWS SageMaker, GCP AI)
+
+Responsibilities:
+- Develop and deploy machine learning models
+- Analyze large healthcare datasets
+- Collaborate with medical professionals
+- Present findings to stakeholders
+- Mentor junior data scientists
